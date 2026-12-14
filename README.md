@@ -15,7 +15,7 @@ coworker/
 | 你想做什么 | 去这里 |
 |---|---|
 | 在 Linux 上运行 / 改代码 | [`linux/`](./linux) |
-| 在 Windows 上直接用，不想装环境 | 下载 [Releases](https://github.com/123454321234543/coworker/releases) 里的 `Relay-Studio-Windows-x64.zip`，解压后双击 `start.cmd` |
+| 在 Windows 上直接用，不想装环境 | 下载 [Releases](https://github.com/hjf-dev/coworker/releases) 里的 `Relay-Studio-Windows-x64.zip`，解压后双击 `start.cmd` |
 | 在 Windows 上跑本仓库的打包版 | [`windows/`](./windows)，需本机已装 Node.js 22.12+ |
 
 > Windows 免安装压缩包内置 Node 运行时（84MB），体积原因放在 **Releases** 附件里，没有进仓库。

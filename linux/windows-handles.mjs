@@ -32,11 +32,13 @@ export function windowsDrives() {
   ).filter((d, i) => mask & (1 << i) && local(d));
 }
 
-// Pin each ancestor without write/delete sharing, then inspect the opened object
-// (not a resolved symlink). Keep these handles until the filesystem operation ends.
+// Pin each ancestor without delete sharing, then inspect the opened object (not
+// a resolved symlink). Deleting or renaming the pinned directory is still refused
+// (that needs FILE_SHARE_DELETE), but write sharing is required: without it,
+// CreateHardLinkW and MoveFileEx inside the pinned directory fail with EBUSY.
 function pin(target, directory) {
   const k = kernel();
-  const handle = k.open(target, 0x81, 1, null, 3, 0x02200000, 0); // READ_DATA | READ_ATTRIBUTES, OPEN_EXISTING, BACKUP_SEMANTICS | OPEN_REPARSE_POINT
+  const handle = k.open(target, 0x81, 3, null, 3, 0x02200000, 0); // READ_DATA | READ_ATTRIBUTES, OPEN_EXISTING, BACKUP_SEMANTICS | OPEN_REPARSE_POINT
   if (Number(handle) === -1)
     reject("无法访问路径：文件或目录不存在、正被占用或没有权限。");
   try {

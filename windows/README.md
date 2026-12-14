@@ -6,7 +6,7 @@
 
 ### 1. 免安装（推荐）
 
-到仓库的 [Releases](https://github.com/123454321234543/coworker/releases) 页面下载 `Relay-Studio-Windows-x64.zip`，完整解压到本地可写目录后双击 `start.cmd`。
+到仓库的 [Releases](https://github.com/hjf-dev/coworker/releases) 页面下载 `Relay-Studio-Windows-x64.zip`，完整解压到本地可写目录后双击 `start.cmd`。
 压缩包里带有内置的 Node.js 运行时（`runtime\node.exe`），**不需要**安装 Node.js。
 
 > `runtime\node.exe` 有 84MB，不适合放进 Git 仓库，所以本目录不含它；它只随 Releases 的压缩包分发。

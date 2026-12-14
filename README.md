@@ -65,4 +65,6 @@ cd linux
 
 ## 许可
 
-本仓库尚未声明开源许可证。在补充 LICENSE 之前，默认保留所有权利。
+[MIT License](./LICENSE) © 2026 hjf
+
+可自由使用、修改、分发，包括商业用途，保留版权声明即可。第三方依赖的许可证见 `windows/licenses/`。

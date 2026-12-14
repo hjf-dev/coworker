@@ -1,0 +1,322 @@
+.fileRoot,
+.fileLayout header,
+.fileLayout footer,
+.fileCrumb,
+.fileApproval header,
+.fileApproval footer {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.fileRoot {
+  font-size: 12px;
+  color: #56614f;
+  overflow-wrap: anywhere;
+  margin-bottom: 12px;
+}
+.fileLayout {
+  display: grid;
+  grid-template-columns: minmax(180px, 32%) minmax(0, 1fr);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.fileLayout header,
+.fileLayout footer {
+  padding: 10px 12px;
+  min-height: 43px;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+}
+.fileLayout header b,
+.fileCrumb code,
+.fileName {
+  overflow-wrap: anywhere;
+}
+.fileExplorer {
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+}
+.fileExplorer header > div,
+.fileEditor header .dirty {
+  margin-left: auto;
+}
+.fileCrumb {
+  padding: 6px 9px;
+  background: #f0f3ec;
+  font-size: 11px;
+}
+.fileList {
+  min-height: 170px;
+  max-height: 52vh;
+  overflow: auto;
+  padding: 5px;
+}
+.fileList button {
+  display: flex;
+  gap: 9px;
+  text-align: left;
+  align-items: center;
+  width: 100%;
+  padding: 7px 8px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+.fileList button span {
+  overflow-wrap: anywhere;
+}
+.fileList button:hover,
+.fileList .picked {
+  background: #eaf2e1;
+}
+.fileList svg {
+  color: #738465;
+}
+.fileList small {
+  display: block;
+  color: #727c70;
+  padding: 15px 8px;
+}
+.fileEditor {
+  display: flex;
+  flex-direction: column;
+  min-height: 350px;
+}
+.fileEditor header b {
+  font: 600 12px var(--mono);
+}
+.fileEditor .dirty {
+  font-size: 10px;
+  color: #94713d;
+  white-space: nowrap;
+}
+.fileLayout footer {
+  margin-top: auto;
+  border-bottom: 0;
+  border-top: 1px solid var(--line);
+  color: #66705e;
+  font-size: 11px;
+}
+.fileEditor footer .btn {
+  margin-left: auto;
+}
+.fileName {
+  padding: 14px;
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+}
+.fileName input,
+.editorText {
+  border: 1px solid var(--line);
+  padding: 8px;
+}
+.editorText {
+  flex: 1;
+  width: 100%;
+  min-height: 255px;
+  resize: vertical;
+  border: 0;
+  outline-offset: -2px !important;
+  padding: 14px;
+  font: 13px/1.65 var(--mono);
+  tab-size: 4;
+  white-space: pre;
+  overflow: auto;
+}
+.editorEmpty {
+  margin: auto;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: #75816b;
+}
+.workspaceFiles > .error {
+  margin-top: 10px;
+}
+.filePolicy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-top: 1px solid #e5e9df;
+  font-size: 11px;
+  flex-wrap: wrap;
+  color: #5d6955;
+}
+.filePolicy select {
+  font-size: 11px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 3px;
+  background: white;
+}
+.filePolicy small {
+  font-size: 11px;
+}
+.fileApproval {
+  margin-top: 12px;
+  border: 1px solid #c9d6b9;
+  border-left: 3px solid #8fb75e;
+  background: #fafcf7;
+  padding: 13px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+.fileApproval h3 {
+  font-size: 14px;
+}
+.fileApproval p {
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+.fileApproval footer {
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+.changeCols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  gap: 8px;
+}
+.changeCols b {
+  font-size: 11px;
+}
+.changeCols pre {
+  background: white;
+  border: 1px solid var(--line);
+  max-height: 220px;
+  overflow: auto;
+  padding: 9px;
+  margin: 4px 0;
+  font: 12px/1.5 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.fileLog {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.fileLog p {
+  margin: 4px 0;
+}
+.fileExplorer footer {
+  justify-content: space-between;
+}
+@media (max-width: 660px) {
+  .fileLayout {
+    grid-template-columns: 1fr;
+  }
+  .fileExplorer {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .fileList {
+    min-height: 60px;
+    max-height: 210px;
+  }
+  .fileEditor {
+    min-height: 210px;
+  }
+  .editorText {
+    min-height: 190px;
+  }
+}
+.taskFolder,
+.attachFile,
+.folderAddress > div,
+.folderChoices button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.taskFolder {
+  padding: 9px 13px;
+  border-bottom: 1px solid var(--line);
+  background: #f7faf4;
+  flex-wrap: wrap;
+}
+.taskFolder .btn {
+  font-size: 12px;
+}
+.taskFolder code {
+  font: 11px var(--mono);
+  color: #57684f;
+  overflow-wrap: anywhere;
+}
+.attachFile {
+  font-size: 11px;
+  gap: 4px;
+  color: #52604d;
+  padding: 4px;
+  white-space: nowrap;
+}
+.folderAddress {
+  display: grid;
+  gap: 7px;
+}
+.folderAddress input {
+  min-width: 0;
+  flex: 1;
+  font-family: var(--mono);
+}
+.folderAddress .ib {
+  flex: none;
+}
+.folderChoices {
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  max-height: 34vh;
+  min-height: 100px;
+  overflow: auto;
+  background: white;
+  padding: 4px;
+}
+.folderChoices button {
+  width: 100%;
+  text-align: left;
+  padding: 8px;
+  border-radius: 3px;
+  font-size: 13px;
+}
+.folderChoices button:hover {
+  background: #eef4e8;
+}
+.folderChoices button span {
+  overflow-wrap: anywhere;
+}
+.folderChoices button svg {
+  color: #657a57;
+}
+.folderChoices button svg:last-child {
+  margin-left: auto;
+}
+.folderChoices p {
+  padding: 16px;
+  color: #75806e;
+}
+.folderPicker footer {
+  margin-top: 0;
+}
+@media (max-width: 410px) {
+  .composerBar {
+    flex-wrap: wrap;
+  }
+  .composerBar > .btn {
+    margin-left: auto;
+  }
+}
+.folderDrives {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.folderDrives label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}

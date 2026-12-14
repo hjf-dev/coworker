@@ -1,0 +1,17 @@
+# Linux 源码目录的构建产物与运行时数据
+/linux/node_modules/
+/linux/dist/
+/linux/release/
+/linux/.relay/
+/linux/relay-memory/
+/linux/test-results/
+
+# Windows 便携包里的 Node 运行时（84MB，随 Releases 附件分发，不入库）
+/windows/runtime/node.exe
+
+# 密钥与本地临时文件
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

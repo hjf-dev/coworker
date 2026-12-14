@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><title>Relay 网页接力</title>
+  <style>
+    body {
+      width: 280px;
+      background: #f7f8f4;
+      color: #202622;
+      font: 14px system-ui;
+      margin: 20px;
+    }
+    h2 {
+      font-size: 20px;
+    }
+    p {
+      line-height: 1.6;
+    }
+    input,
+    button {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 10px;
+      margin: 4px 0;
+      border: 1px solid #aeb6aa;
+      border-radius: 5px;
+    }
+    button {
+      background: #25322b;
+      color: white;
+      cursor: pointer;
+    }
+    button:last-of-type {
+      background: white;
+      color: #263329;
+    }
+    output {
+      display: block;
+      margin-top: 10px;
+    }
+    #options label {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin: 8px 0;
+      cursor: pointer;
+      overflow-wrap: anywhere;
+    }
+    #options input {
+      width: auto;
+    }
+  </style>
+  <h2>Relay 网页接力</h2>
+  <p>授权后，扩展会向当前 AI 聊天页发送共享任务并回传新回复。</p>
+  <input id="code" placeholder="工作台配对码" aria-label="配对码" /><button
+    id="editors"
+  >
+    选择聊天输入框
+  </button>
+  <div id="options" role="group" aria-label="可选聊天输入框"></div>
+  <button id="bind">授权当前标签页</button
+  ><button id="off">解除绑定</button
+  ><output id="status"></output>
+  <script type="module" src="popup.js"></script>
+</html>

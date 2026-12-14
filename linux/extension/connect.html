@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Relay · 选择聊天标签页</title>
+    <link rel="stylesheet" href="connect.css" />
+  </head>
+  <body>
+    <main>
+      <small class="brand">RELAY / BROWSER CONNECTION</small>
+      <h1>选择聊天标签页</h1>
+      <p id="agent"></p>
+      <button id="list">列出已打开的网页</button>
+      <p class="note">
+        允许后显示此浏览器各窗口的普通网页。列表只在扩展中显示，不会发给工作台或
+        AI。浏览器设置页、扩展页和工作台本身不在列表中。
+      </p>
+      <label id="filter" hidden
+        >筛选标签页<input
+          id="search"
+          type="search"
+          placeholder="输入网页标题或域名"
+      /></label>
+      <div id="tabs" aria-label="可连接的标签页"></div>
+      <div id="confirmation" hidden>
+        <p id="selection"></p>
+        <label id="mode" hidden
+          >网页控件<select id="method">
+            <option value="auto">自动识别（或使用已保存的标定）</option>
+            <option value="editor">去聊天页点选输入框</option>
+            <option value="calibrate">在聊天页标定控件</option>
+          </select></label
+        >
+        <button id="editors">选择聊天输入框</button>
+        <fieldset id="choices" hidden>
+          <legend>此标签页的输入框</legend>
+          <div id="options"></div>
+        </fieldset>
+        <button id="connect">授权此标签页</button>
+      </div>
+      <output id="status" role="status" aria-live="polite"></output>
+      <p class="note">
+        同一浏览器可以连接多位
+        Agent：在工作台分别点击各自的“连接”，为每位选择不同的标签页。请勿在协作期间切换或刷新对话。
+      </p>
+    </main>
+    <script type="module" src="connect.js"></script>
+  </body>
+</html>

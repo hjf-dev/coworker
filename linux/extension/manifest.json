@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Relay · 网页接力",
+  "version": "0.5.4",
+  "description": "将你选择的 AI 聊天标签页加入本机 Relay 工作台。",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_permissions": ["tabs"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["http://127.0.0.1/*", "http://localhost/*"],
+      "js": ["workspace-link.js"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Relay 网页接力"
+  },
+  "background": { "service_worker": "worker.js" }
+}

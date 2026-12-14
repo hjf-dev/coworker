@@ -1,0 +1,437 @@
+.apiStudio {
+  min-height: 100vh;
+  background: #fafbf9;
+  color: #232d30;
+}
+.apiTop,
+.apiWordmark,
+.apiLocal,
+.apiKicker,
+.apiHeading,
+.apiProject,
+.apiTabs,
+.apiMemberTop,
+.apiActions,
+.apiLaunch,
+.apiProgress,
+.apiMessage header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.apiTop {
+  min-height: 62px;
+  padding: 0 max(20px, calc((100% - 1160px) / 2));
+  background: #202727;
+  color: white;
+  justify-content: space-between;
+}
+.apiWordmark img {
+  width: 28px;
+  height: 28px;
+}
+.apiWordmark b {
+  font-size: 24px;
+}
+.apiWordmark span,
+.apiKicker,
+.apiLocal,
+.apiIndex {
+  font: 12px var(--mono);
+}
+.apiWordmark span {
+  color: #cee7bb;
+  border-left: 1px solid #72837a;
+  padding-left: 10px;
+}
+.apiLocal {
+  color: #d8dfdb;
+}
+.apiLocal i {
+  width: 7px;
+  height: 7px;
+  background: #b0de83;
+  border-radius: 50%;
+}
+.apiFrame {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px 40px;
+}
+.apiProject {
+  padding: 26px 0 22px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.apiKicker {
+  color: #5e7166;
+}
+.apiProject h1 {
+  font-size: 27px;
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+.apiStudio code {
+  font: 12px var(--mono);
+  color: #53676a;
+  overflow-wrap: anywhere;
+}
+.apiTabs {
+  border-bottom: 1px solid #cbd7d1;
+  gap: 25px;
+}
+.apiTabs button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 0;
+  color: #5d6e71;
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 3px solid transparent;
+}
+.apiTabs button[aria-current] {
+  color: #30482c;
+  border-color: #688e43;
+}
+.apiGrid {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  gap: 36px;
+}
+.apiRail {
+  padding: 24px 20px 0 0;
+  border-right: 1px solid #dde3de;
+}
+.apiConversation,
+.apiMemory {
+  padding-top: 24px;
+}
+.apiHeading {
+  margin-bottom: 15px;
+}
+.apiHeading > svg {
+  width: 18px;
+  height: 18px;
+  color: #49655b;
+}
+.apiHeading h2 {
+  font-size: 17px;
+}
+.apiHeading > span {
+  color: #55645c;
+  font: 12px var(--mono);
+}
+.apiMember {
+  padding: 13px 0;
+  border-top: 1px solid #dbe2dd;
+  overflow-wrap: anywhere;
+}
+.apiMemberTop {
+  margin-bottom: 6px;
+}
+.apiIndex {
+  color: #615790;
+  background: #eeebf5;
+  padding: 4px;
+  border-radius: 3px;
+}
+.apiMember p,
+.apiLaunch small,
+.apiMessage small,
+.apiMemoryRow small {
+  font-size: 12px;
+  color: #52636a;
+}
+.apiMember p {
+  margin: 6px 0;
+}
+.apiMember .apiAssignment {
+  white-space: pre-wrap;
+  width: 100%;
+  max-height: 9em;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  color: #344944;
+  line-height: 1.5;
+}
+.apiAssignmentLimit {
+  color: #55645c;
+  font-size: 12px;
+}
+.apiActions {
+  gap: 3px;
+}
+.apiAdd {
+  margin-top: 10px;
+}
+.apiTask {
+  width: 100%;
+  height: 105px;
+  min-height: 64px;
+  resize: vertical;
+  background: white;
+  border: 1px solid #b9c8c2;
+  border-radius: 5px;
+  padding: 14px;
+  font-size: 15px;
+}
+.apiControls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin: 12px 0;
+}
+.apiControls label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #475856;
+}
+.apiControls input {
+  accent-color: #46713d;
+}
+.apiControls select,
+.apiLogTitle select {
+  max-width: 100%;
+  min-width: 0;
+  padding: 4px;
+  border: 1px solid #ccd5cf;
+  border-radius: 4px;
+  background: #fff;
+  font-size: 12px;
+}
+.apiLaunch,
+.apiProgress {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.apiRecall {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: #475856;
+}
+.apiRecall summary {
+  cursor: pointer;
+  padding: 5px 0;
+}
+.apiRecall summary svg {
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.apiRecall small {
+  margin-left: 6px;
+  color: #52636a;
+}
+.apiRecall fieldset {
+  margin: 8px 0 0;
+  min-width: 0;
+  padding: 6px 10px;
+  border: 1px solid #ccd5cf;
+  border-radius: 4px;
+}
+.apiRecallList {
+  max-height: 230px;
+  overflow: auto;
+}
+.apiRecallRow,
+.apiRecallRow label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.apiRecallRow label {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 0;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.apiRecallRow input {
+  accent-color: #46713d;
+}
+.apiTrace {
+  margin: 0 0 12px;
+  padding: 12px 15px;
+  border-left: 3px solid #52918a;
+  background: #eef5f3;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.apiTrace header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+.apiTrace small {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.apiTrace p,
+.apiTrace details {
+  margin-top: 5px;
+  color: #3c5856;
+}
+.apiPreview {
+  padding-top: 8px;
+  margin-top: 8px;
+  border-top: 1px solid #cbdcd6;
+  white-space: pre-wrap;
+  max-height: 15em;
+  overflow: auto;
+  line-height: 1.6;
+}
+.apiModelChoices {
+  margin: 0;
+  min-width: 0;
+  border: 1px solid #cbd3c7;
+  border-radius: 4px;
+  padding: 7px;
+}
+.apiModelChoices legend {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0 4px;
+}
+.apiModelChoices > div {
+  max-height: 168px;
+  overflow: auto;
+}
+.form .apiModelChoices label {
+  display: flex;
+  align-items: center;
+  padding: 7px;
+  min-height: 32px;
+  cursor: pointer;
+  font: 13px var(--mono);
+  overflow-wrap: anywhere;
+}
+.form .apiModelChoices label:has(:checked) {
+  background: #e7f1dc;
+}
+.form .apiModelChoices input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin: 0;
+  padding: 0;
+  accent-color: #496e3e;
+}
+.apiLogTitle {
+  border-top: 1px solid #d5ded8;
+  margin: 24px 0 14px;
+  padding-top: 19px;
+  flex-wrap: wrap;
+}
+.apiLogTitle select {
+  margin-left: auto;
+  max-width: min(100%, 240px);
+}
+.apiEmpty,
+.apiLoading {
+  padding: 8px 0;
+  font-size: 14px;
+  color: #627274;
+}
+.apiMessage {
+  border-left: 3px solid #6b9386;
+  background: white;
+  margin-bottom: 12px;
+  padding: 13px 16px;
+}
+.apiMessage.user {
+  background: #f0f3f8;
+  border-color: #7d91ac;
+}
+.apiMessage header {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+.apiMessage header small {
+  margin-left: auto;
+}
+.apiMessage > div,
+.apiNote pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.65;
+}
+.apiProgress {
+  background: #edf3e7;
+  padding: 10px 13px;
+  font-size: 13px;
+}
+.apiAlert {
+  background: #fff0e6;
+  color: #863d24;
+  padding: 10px 15px;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+}
+.apiNote {
+  padding: 18px;
+}
+.apiMemoryRow {
+  width: 100%;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 0;
+  text-align: left;
+  border-bottom: 1px solid #d2ddd6;
+}
+.apiMemoryRow span {
+  flex: 1;
+}
+.apiMemoryRow b {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+@media (max-width: 760px) {
+  .apiGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+  .apiRail {
+    border-right: 0;
+    border-bottom: 1px solid #dbe2dd;
+    padding: 17px 0;
+  }
+  .apiMember {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 5px 12px;
+    padding: 8px 0;
+  }
+  .apiMemberTop {
+    margin: 0;
+  }
+  .apiMember p {
+    margin: 0;
+  }
+  .apiFrame {
+    padding: 0 14px 25px;
+  }
+  .apiTabs {
+    gap: 13px;
+  }
+  .apiTabs button {
+    font-size: 13px;
+  }
+  .apiProject {
+    padding: 17px 0;
+  }
+  .apiProject h1 {
+    font-size: 23px;
+  }
+  .apiLaunch .btn {
+    margin-left: auto;
+  }
+}
